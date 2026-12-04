@@ -106,5 +106,4 @@ The final dashboard gives a clear picture of Airbnb's growth, city performance, 
 Author
 Omkar Ashok Jelugadekar
 
-B.Tech – Electronics and Communication Engineering
 Data Analysis | Power BI | SQL | Python
