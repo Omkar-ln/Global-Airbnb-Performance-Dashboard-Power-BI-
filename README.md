@@ -1,109 +1,96 @@
-Global Airbnb Performance Dashboard | Power BI
 
-Project Overview
-In this project, I built a Power BI dashboard to understand how Airbnb performs across 10 cities around the world. I looked at how many listings there are, how much they cost, how guests rate them, and how much people can trust the hosts.
+# Global Airbnb Performance Dashboard
 
-The dashboard puts everything in one place, so anyone can click around and quickly see which cities, room types, and hosts stand out.
+An interactive **Power BI dashboard** that shows how Airbnb listings grew, peaked and changed across 10 global cities, and how guests rate their stays. It covers the full life of the platform, from its introduction to the COVID-19 slowdown, and compares cities on listings, reviews, prices and ratings.
 
-Business Objective
-The goal was to answer simple questions like:
+**Tools:** Power BI Desktop
+**Dataset:** [add your data source here], 279,712 listings, 10 cities, 182.02K hosts, 144 property types, 5.37M reviews
 
-How has Airbnb grown over the years?
-Which cities have the most listings and reviews?
-Which room types are the most expensive?
-Which cities do guests love the most (and the least)?
-When do people travel the most?
-Can guests trust the hosts?
+---
 
-I used KPIs and interactive visuals to find patterns and differences that a business team could act on.
+## Dashboard preview
 
-Key Performance Indicators
-The dashboard shows these main numbers at the top:
+| Overview | Ratings |
+|---|---|
+| ![Overview](/images/Overview.png) | ![Ratings](/images/Rating.png) |
 
-Listings – 2,79,712 places listed on Airbnb.
-Cities – 10 cities covered.
-Hosts – 1,82,024 hosts.
-Property Types – 144 different types of properties.
-Reviews – 5,373K guest reviews.
+---
 
-Analysis Performed
-1. New Listings Over Time
-I tracked how many new listings were added each year from 2008 to 2020, split by room type (entire place, private room, shared room, hotel room).
+## What is in this repository
 
-I also divided Airbnb's story into six phases: Introduction, Growth, Maturity, Decline, Reinvention, and COVID-19. New listings peaked in 2015, slowed down in 2016–2017 because of stricter local rules, grew again from 2018, and then dropped sharply in 2020 due to COVID-19.
+| File | Description |
+|---|---|
+| `[your file name].pbix` | The Power BI dashboard (2 pages) |
+| `Insights.md` | Short summary of the insights found |
+| `images/` | Dashboard screenshots |
+| README.md | Project overview |
 
-2. Market Share by City
-I compared the number of listings in each city and added a cumulative % line to show how much the top cities contribute.
+---
 
-Paris, New York, and Sydney together make up almost half of all listings and 59% of all reviews. Paris is at the top. The chart also shows how many listings belong to Superhosts.
+## Business questions
 
-3. Average Price by Room Type
-I compared average prices across room types. Hotel rooms are the most expensive ($800), then entire places ($673), shared rooms ($580), and private rooms ($462).
+- How did Airbnb's listings grow over time, and when did growth slow down?
+- Which room types and cities have the most listings and reviews?
+- How do prices differ by room type?
+- How do cities compare on guest ratings (accuracy, cleanliness, communication, value)?
+- How many listings come from Super Hosts?
 
-4. Ratings by City
-I built a color-coded heatmap showing guest ratings for Accuracy, Cleanliness, Communication, Location, and Value in every city. Users can switch between overall and detailed ratings.
+---
 
-Mexico City and Rio de Janeiro are the best rated. Hong Kong and Istanbul are the lowest. Across cities, Cleanliness and Value for money get the lowest scores.
+## Dashboard pages
 
-5. Review Frequency
-I checked how often the same person writes reviews. Most guests (86.5%) wrote only one review, and 98.8% wrote three or fewer.
+**1. Overview**
+- KPI cards: Listings (279,712), Cities (10), Hosts (182.02K), Property Types (144), Reviews (5.37M)
+- Timeline of total and new listings by room type (private room, entire place, hotel room, shared room)
+- Platform life stages marked on the chart: Introduction, Growth, Maturity, Decline, Reinvention and COVID-19
+- A short written summary of the growth story, and a button that opens the Ratings page
 
-One reviewer had 283 reviews, which looks unusual. It could be a data error or a very active traveler, so I flagged it.
+**2. Ratings**
+- Listings by city, split into Super Host and non-Super Host listings, with a cumulative % line
+- Average price by room type
+- Ratings by city for Accuracy, Cleanliness, Communication and Value, shown as a colour-coded table
+- Buttons to switch between **Overall rating** and **Detailed rating**
 
-6. Seasonality of Reviews
-I looked at which months get the most reviews in Mexico City, New York, Paris, Rome, and Sydney.
+---
 
-Paris and Rome get the most reviews from April to August (European summer). New York gets a boost in November and December (holiday season).
+## Key insights
 
-7. Host Trust
-I checked how many hosts have a verified identity and a profile picture. About 66.9% of hosts are fully verified, and only a tiny share (0.1%–0.3%) have no profile picture, so most hosts show at least one trust signal.
+- The dataset covers **279,712 listings** from **182.02K hosts** across **10 cities**, with **5.37M reviews**.
+- New listings peaked in **2015**. Growth slowed in **2016 and 2017** (partly because of tighter local regulations), returned from **2018**, and was halted by **COVID-19**.
+- **Entire places** are by far the most common listing type, followed by private rooms. Hotel rooms and shared rooms are a very small share.
+- **Paris, New York City and Sydney** together account for almost half of all listings and 59% of reviews. Paris has the most listings and reviews of any city.
+- Most listings in every city come from non-Super Hosts.
+- Average price is highest for **hotel rooms ($800.21)**, then entire places ($673.35), shared rooms ($579.92) and private rooms ($462.44).
+- Average ratings are high everywhere: **Communication 9.7** and Accuracy 9.6 are the best, while **Cleanliness and Value are lowest at 9.3**.
+- **Mexico City** scores highest across all four rating types, and **Istanbul and Hong Kong** score lowest.
 
-Tools & Technologies
-Power BI
-Power Query
-DAX
-Microsoft Excel
-Data Visualization
+---
 
-Dashboard Features
-The dashboard is interactive, so users can explore the data themselves.
+## Approach
 
-Users can compare:
+1. Loaded the Airbnb listing, host, review and rating data into Power BI.
+2. Built KPI cards for listings, cities, hosts, property types and reviews.
+3. Built a timeline of listings by room type and marked the platform's life stages on it.
+4. Built a ratings page comparing cities on listings, Super Host share, prices and rating scores.
+5. Added buttons for navigation and for switching between overall and detailed ratings.
 
-Cities
-Room types
-Property types
-Superhost vs. non-Superhost listings
-Overall vs. detailed ratings
-Review frequency
-Monthly review trends
-Host verification and trust
+---
 
-Project Workflow
-Collected and reviewed the Airbnb dataset.
-Cleaned and transformed the data using Power Query.
-Prepared the data for analysis.
-Created KPIs and measures using DAX.
-Built interactive charts and visuals in Power BI.
-Compared cities, room types, and time periods.
-Wrote short insights on each page to explain what the data shows.
+## Skills demonstrated
 
-Key Learning
-This project gave me hands-on practice in turning a large, raw dataset into a clear and interactive dashboard.
+Power BI dashboard design, data visualization, data storytelling, KPI design, interactive navigation and business insight writing.
 
-I practiced:
+---
 
-Cleaning and transforming data
-Creating KPIs and DAX measures
-Building different types of Power BI visuals
-Telling a story with data using short written insights
-Spotting unusual data points
-Comparing performance across cities and categories
+## How to open the dashboard
 
-Project Outcome
-The final dashboard gives a clear picture of Airbnb's growth, city performance, guest ratings, and host trust. It makes it easy to compare cities and room types and understand what drives listings, reviews, and guest satisfaction.
+1. Download the `.pbix` file from this repository.
+2. Open it in **Power BI Desktop** (free from Microsoft).
+3. Use the buttons on each page to move around and change the ratings detail level.
 
-Author
-Omkar Ashok Jelugadekar
+---
 
-Data Analysis | Power BI | SQL | Python
+## Author
+
+**Omkar Ashok Jelugadekar**
+[GitHub](https://github.com/Omkar-ln) | [LinkedIn](https://www.linkedin.com/in/omkarjelugadekar/)
